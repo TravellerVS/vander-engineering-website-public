@@ -657,6 +657,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vanderengineering.com/blog/automation-works-better-when-the-worktree-is-clean"/>
   </url>
   <url>
+    <loc>https://vanderengineering.com/blog/chatgpt-remote-sessions-vs-openclaw</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vanderengineering.com/blog/chatgpt-remote-sessions-vs-openclaw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vanderengineering.com/blog/chatgpt-remote-sessions-vs-openclaw"/>
+  </url>
+  <url>
     <loc>https://vanderengineering.com/blog/how-to-set-up-a-developer-agent-with-openclaw-and-codex</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>monthly</changefreq>
@@ -811,6 +819,14 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://vanderengineering.com/es/blog/building-a-secure-openclaw-agent-for-business-operations"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://vanderengineering.com/nl/blog/building-a-secure-openclaw-agent-for-business-operations"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vanderengineering.com/blog/building-a-secure-openclaw-agent-for-business-operations"/>
+  </url>
+  <url>
+    <loc>https://vanderengineering.com/blog/local-ai-on-a-macbook</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vanderengineering.com/blog/local-ai-on-a-macbook"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vanderengineering.com/blog/local-ai-on-a-macbook"/>
   </url>
   <url>
     <loc>https://vanderengineering.com/blog/my-eight-year-old-built-video-game-using-codex</loc>
