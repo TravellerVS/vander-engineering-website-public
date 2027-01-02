@@ -665,6 +665,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vanderengineering.com/blog/chatgpt-remote-sessions-vs-openclaw"/>
   </url>
   <url>
+    <loc>https://vanderengineering.com/blog/how-much-time-did-claude-code-save-me</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vanderengineering.com/blog/how-much-time-did-claude-code-save-me"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vanderengineering.com/blog/how-much-time-did-claude-code-save-me"/>
+  </url>
+  <url>
     <loc>https://vanderengineering.com/blog/how-to-set-up-a-developer-agent-with-openclaw-and-codex</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>monthly</changefreq>
